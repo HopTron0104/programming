@@ -1,0 +1,33 @@
+{
+  "bai": "Bai 1 - Tich vo huong cua hai vector bang OpenMP (C)",
+  "moi_truong": {
+    "he_dieu_hanh": "Windows",
+    "trinh_bien_dich": "GCC 16.2.0 (MSYS2 UCRT64)",
+    "co_bien_dich": "-O2 -fopenmp",
+    "so_luong_toi_da": 20,
+    "so_lan_do_moi_cau_hinh": 3
+  },
+  "kich_ban": [
+    {
+      "ten": "Kich ban 1: du lieu lon",
+      "N": 100000000,
+      "ket_qua": [
+        {"p": 1, "T_seq": 0.073333, "T_par": 0.073333, "speedup": 1.00, "efficiency": 1.00},
+        {"p": 2, "T_seq": 0.073333, "T_par": 0.052333, "speedup": 1.40, "efficiency": 0.70},
+        {"p": 4, "T_seq": 0.073333, "T_par": 0.043333, "speedup": 1.69, "efficiency": 0.42},
+        {"p": 6, "T_seq": 0.073333, "T_par": 0.041000, "speedup": 1.79, "efficiency": 0.30}
+      ]
+    },
+    {
+      "ten": "Kich ban 2: du lieu nho",
+      "N": 1000000,
+      "ket_qua": [
+        {"p": 1, "T_seq": 0.001333, "T_par": 0.001333, "speedup": 1.00, "efficiency": 1.00},
+        {"p": 2, "T_seq": 0.001333, "T_par": 0.001000, "speedup": 1.33, "efficiency": 0.67},
+        {"p": 4, "T_seq": 0.001333, "T_par": 0.000667, "speedup": 2.00, "efficiency": 0.50},
+        {"p": 6, "T_seq": 0.001333, "T_par": 0.000667, "speedup": 2.00, "efficiency": 0.33}
+      ]
+    }
+  ],
+  "ghi_chu": "T_seq, T_par tinh bang giay, la trung binh cua 3 lan do. speedup = T_seq / T_par, efficiency = speedup / p."
+}
